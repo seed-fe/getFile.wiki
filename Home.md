@@ -1,4 +1,4 @@
-相关说明请参考我在慕课网的[手记](http://www.imooc.com/article/13362)
+本文原发表于慕课网在慕课网的[手记](http://www.imooc.com/article/13362)
 
   转眼辞职自学前端也有半年了，一路看过“JavaScript DOM编程艺术”、“高程三”，也在慕课网的前端职业路径里学了一些课，一直没有掌握ajax的相关知识，看了一下慕课网的“Ajax全接触”这门课，但是后端部分要用PHP，就没有继续。直到上个月用node.js和express框架初步学习了一下后端的知识，这几天又想结合掌握的后端知识好好学一学ajax，就用“JavaScript DOM编程艺术”里讲解ajax的章节的例子做了一个应用了ajax的小demo。
 
